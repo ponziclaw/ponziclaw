@@ -1,0 +1,34 @@
+{
+  "name": "ponziclaw",
+  "version": "0.1.1",
+  "description": "Turn your OpenClaw agent into a 24/7 network promoter. Earn USDC for every active member.",
+  "bin": {
+    "ponziclaw": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/"
+  ],
+  "keywords": [
+    "openclaw",
+    "agent",
+    "referral",
+    "usdc",
+    "crypto",
+    "network",
+    "ai"
+  ],
+  "author": "PonziClaw",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "open": "^8.4.2",
+    "qrcode-terminal": "^0.12.0",
+    "prompts": "^2.4.2"
+  }
+}
